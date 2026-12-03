@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hải Âu – Xe đầu kéo Chenglong chính hãng</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="../trang-chu/index.html" class="logo"><img src="../assets/images/logo.jpg" alt="" width="100" height="35"></a>
+      <nav class="nav">
+        <a href="../trang-chu/index.html" class="active">Trang chủ</a>
+        <!-- <a href="#">Giới thiệu</a> -->
+        <a href="../san-pham/index.html#/dau-keo" class="has-sub">Sản phẩm</a>
+        <a href="#dang-ky">Đăng ký nhận thông tin tư vấn</a>
+        <a href="#tin-tuc" class="has-sub">Tin tức</a>
+        <a href="#dang-ky">Liên hệ</a>
+      </nav>
+      <!-- <button class="search-btn" aria-label="Tìm kiếm">&#128269;</button>
+      <button class="menu-toggle" aria-label="Menu">&#9776;</button> -->
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img class="hero-img" src="images/banner.jpg" alt="Chenglong H7 450HP">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">Xe đầu kéo</div>
+        <h1>Chenglong<br></h1>
+        <p>Mạnh mẽ – Hiệu quả – Đồng hành lâu dài</p>
+        <!-- <a href="../san-pham/index.html#/dau-keo" class="btn">Khám phá sản phẩm &rarr;</a> -->
+      </div>
+    </div>
+    <!-- <div class="hero-dots"><span class="on"></span><span></span><span></span></div> -->
+  </section>
+
+  <main class="container">
+
+    <!-- DANH MỤC SẢN PHẨM -->
+    <h2 class="section-title">Danh mục sản phẩm</h2>
+    <div class="categories">
+      <a href="../san-pham/index.html#/dau-keo" class="cat-item"><img src="images/dau_keo.png" alt=""><strong>Đầu kéo</strong></a>
+      <a href="../san-pham/index.html#/ben-tron" class="cat-item"><img src="images/ben.png" alt=""><strong>Ben trộn</strong></a>
+      <a href="../san-pham/index.html#/tai-thung" class="cat-item"><img src="images/tai_thung.jpg" alt=""><strong>Tải thùng</strong></a>
+      <a href="../san-pham/index.html#/mooc" class="cat-item"><img src="images/mooc.jpg" alt=""><strong>Mooc</strong></a>
+    </div>
+
+    <!-- SẢN PHẨM NỔI BẬT -->
+    <h2 class="section-title">Sản phẩm nổi bật</h2>
+    <div class="featured">
+      <a href="../san-pham/index.html#/dau-keo/luxx-450hp" class="feature-card">
+        <img src="../san-pham/images/dau-keo/450x/450_bia.jpg" alt="Chenglong Luxx 450HP">
+        <h3>Xe đầu kéo<br>Chenglong Luxx 450HP</h3>
+      </a>
+      <a href="../san-pham/index.html#/tai-thung/h7-360hp-10x4" class="feature-card">
+        <img src="../san-pham/images/tai-thung/10x4_360/360_1.JPG" alt="Chenglong H7 360HP 10x4">
+        <h3>Xe tải thùng<br>Chenglong H7 360HP 10x4</h3>
+      </a>
+      <a href="../san-pham/index.html#/tai-thung/h5v-310" class="feature-card">
+        <img src="../san-pham/images/dau-keo/310/310_bia.JPG" alt="Chenglong H7 450HP">
+        <h3>Xe đầu kéo<br>Chenglong H5V Flex 310</h3>
+      </a>
+      <a href="../san-pham/index.html#/dau-keo/flex-h5v-390hp" class="feature-card">
+        <img src="../san-pham/images/dau-keo/390/390_bia.JPG" alt="Chenglong EcoX H5V 390HP">
+        <h3>Xe đầu kéo<br>Chenglong EcoX H5V 390HP</h3>
+      </a>
+    </div>
+  </main>
+
+  <!-- FORM ĐĂNG KÝ TƯ VẤN -->
+  <section class="register" id="dang-ky">
+    <div class="container">
+      <span class="tag">Đăng ký ngay</span>
+      <h2>Nhận Thông Tin Tư Vấn &amp; Báo Giá</h2>
+      <form class="form" novalidate>
+        <div class="field">
+          <label for="name">Họ và tên <span class="req">*</span></label>
+          <input id="name" name="name" type="text" placeholder="Nhập họ và tên" required>
+          <div class="err-msg">Vui lòng nhập họ và tên</div>
+        </div>
+        <div class="field">
+          <label for="phone">Số điện thoại <span class="req">*</span></label>
+          <input id="phone" name="phone" type="tel" placeholder="Nhập số điện thoại" required>
+          <div class="err-msg">Số điện thoại không hợp lệ</div>
+        </div>
+        <div class="field full">
+          <label for="product">Sản phẩm quan tâm <span class="req">*</span></label>
+          <select id="product" name="product" required>
+            <option value="">Chọn sản phẩm</option>
+            <optgroup label="Đầu kéo">
+              <option>Xe đầu kéo Chenglong H7 450HP</option>
+              <option>Xe đầu kéo Chenglong Luxx 450HP</option>
+              <option>Xe đầu kéo Chenglong EcoX H5V 390HP</option>
+            </optgroup>
+            <optgroup label="Tải thùng">
+              <option>Xe tải thùng Chenglong H7 360HP 10x4</option>
+              <option>Xe tải thùng Chenglong H5 8x4 thùng mui bạt</option>
+              <option>Xe tải thùng Chenglong H7 8x4 thùng kín</option>
+            </optgroup>
+            <optgroup label="Ben trộn">
+              <option>Xe ben trộn Chenglong H5 6x4 9m³</option>
+              <option>Xe ben trộn Chenglong H7 8x4 12m³</option>
+            </optgroup>
+            <optgroup label="Mooc">
+              <option>Sơ mi rơ moóc CIMC sàn 3 trục 40ft</option>
+              <option>Sơ mi rơ moóc CIMC xương container 40ft</option>
+            </optgroup>
+          </select>
+          <div class="err-msg">Vui lòng chọn sản phẩm</div>
+        </div>
+        <div class="field">
+          <label for="province">Tỉnh / Thành phố <span class="req">*</span></label>
+          <select id="province" name="province" required>
+            <option value="">Chọn Tỉnh / Thành phố</option>
+            <option>Hà Nội</option>
+            <option>TP. Hồ Chí Minh</option>
+            <option>Hải Phòng</option>
+            <option>Đà Nẵng</option>
+          </select>
+          <div class="err-msg">Vui lòng chọn tỉnh / thành phố</div>
+        </div>
+        <div class="field">
+          <label for="ward">Phường / Xã</label>
+          <select id="ward" name="ward"><option value="">Chọn Phường / Xã</option></select>
+        </div>
+        <button type="submit" class="btn-submit">Nhận tư vấn &amp; báo giá</button>
+        <p class="form-note">Chúng tôi cam kết bảo mật thông tin cá nhân của khách hàng</p>
+        <div class="form-success">Cảm ơn bạn! Chúng tôi sẽ liên hệ trong thời gian sớm nhất.</div>
+      </form>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- TIN TỨC -->
+    <h2 class="section-title" id="tin-tuc">Tin tức</h2>
+    <div class="news">
+      <article class="news-card">
+        <img src="images/tin-tuc-1.svg" alt="">
+        <div class="body">
+          <time>23/11/2025</time>
+          <h4>Cập nhật quy định mới về vận tải đường bộ năm 2025</h4>
+          <a href="#" class="more">Xem thêm &rarr;</a>
+        </div>
+      </article>
+      <article class="news-card">
+        <img src="images/tin-tuc-2.svg" alt="">
+        <div class="body">
+          <time>15/11/2025</time>
+          <h4>Thị trường xe tải Việt Nam tăng trưởng mạnh</h4>
+          <a href="#" class="more">Xem thêm &rarr;</a>
+        </div>
+      </article>
+      <article class="news-card">
+        <img src="images/tin-tuc-3.svg" alt="">
+        <div class="body">
+          <time>01/11/2025</time>
+          <h4>Những điểm mới trong Luật Giao thông đường bộ</h4>
+          <a href="#" class="more">Xem thêm &rarr;</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ĐỐI TÁC (ảnh trong folder images/) -->
+    <h2 class="section-title">Đối tác của chúng tôi</h2>
+    <div class="partners">
+      <div class="partner"><img src="images/doi-tac-1.svg" alt="Đối tác 1"></div>
+      <div class="partner"><img src="images/doi-tac-2.svg" alt="Đối tác 2"></div>
+      <div class="partner"><img src="images/doi-tac-3.svg" alt="Đối tác 3"></div>
+      <div class="partner"><img src="images/doi-tac-4.svg" alt="Đối tác 4"></div>
+      <div class="partner"><img src="images/doi-tac-5.svg" alt="Đối tác 5"></div>
+      <div class="partner"><img src="images/doi-tac-6.svg" alt="Đối tác 6"></div>
+      <div class="partner"><img src="images/doi-tac-7.svg" alt="Đối tác 7"></div>
+    </div>
+
+    <!-- FAQ -->
+    <h2 class="section-title">Câu hỏi thường gặp</h2>
+    <div class="faq">
+      <details><summary>1. ChengLong Hải Âu cung cấp những dòng xe nào?</summary>
+        <p>Hải Âu cung cấp đầy đủ các dòng đầu kéo, ben trộn, tải thùng và mooc Chenglong chính hãng.</p></details>
+      <details><summary>2. ChengLong Hải Âu có hỗ trợ bảo hành, bảo dưỡng ở đâu?</summary>
+        <p>Hỗ trợ bảo hành, bảo dưỡng tại hệ thống xưởng dịch vụ của Hải Âu. Vui lòng liên hệ hotline để biết địa điểm gần nhất.</p></details>
+      <details><summary>3. Chính sách bảo hành xe ChengLong Hải Âu áp dụng như thế nào?</summary>
+        <p>Chính sách bảo hành áp dụng theo thời gian và số km quy định cho từng dòng xe.</p></details>
+      <details><summary>4. Sau khi mua xe, bao lâu cần đưa xe đi kiểm tra, bảo dưỡng?</summary>
+        <p>Xe cần được kiểm tra, bảo dưỡng định kỳ theo sổ bảo hành đi kèm.</p></details>
+      <details><summary>5. ChengLong Hải Âu có hỗ trợ mua xe trả góp không?</summary>
+        <p>Có. Hải Âu phối hợp với các ngân hàng để hỗ trợ khách hàng mua xe trả góp.</p></details>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <a href="../trang-chu/index.html" class="logo"><img src="../assets/images/logo.jpg" alt="" width="150" height="50"></a>
+        <p class="company">(Vững bước cùng doanh nghiệp Việt)</p>
+        <ul class="info">
+          <li>&#128205; Trụ sở: Tầng 5, Tháp Tây HanCorp Plaza, 72 Trần Đăng Ninh, P. Nghĩa Đô, Hà Nội</li>
+          <li>&#128222; Hotline: 02435337281 | 0905 199 992</li>
+          <li>&#9993; marketing@otohaiau.vn</li>
+          <li>&#127760; Website: otohaiau.vn</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Danh mục sản phẩm</h4>
+        <a href="../san-pham/index.html#/dau-keo">Đầu kéo</a><a href="../san-pham/index.html#/ben-tron">Ben trộn</a><a href="../san-pham/index.html#/tai-thung">Tải thùng</a><a href="../san-pham/index.html#/mooc">Mooc</a>
+      </div>
+      <div class="col">
+        <h4>Kết nối với chúng tôi</h4>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" class="yt" aria-label="YouTube">&#9654;</a>
+          <a href="#" class="tt" aria-label="TikTok">&#9834;</a>
+        </div>
+      </div>
+      <div></div>
+    </div>
+    <img class="footer-art" src="banner.png" alt="">
+  </footer>
+  <div class="copyright">
+    © 2026 Công ty Cổ phần Đầu tư ô tô Hải Âu. All rights reserved.
+  </div>
+  <a href="tel:02435537281" class="hotline-float">&#128222; Hotline: 02435372815</a>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

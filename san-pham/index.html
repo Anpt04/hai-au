@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sản phẩm – Hải Âu</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="css/san-pham.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="../trang-chu/index.html" class="logo"><img src="../assets/images/logo.jpg" alt="" width="100" height="35"></a>
+      <nav class="nav">
+        <a href="../trang-chu/index.html">Trang chủ</a>
+        <!-- <a href="../trang-chu/index.html">Giới thiệu</a> -->
+        <a href="#/dau-keo" class="has-sub active">Sản phẩm</a>
+        <a href="../trang-chu/index.html#dang-ky">Đăng ký lái thử</a>
+        <a href="../trang-chu/index.html#tin-tuc" class="has-sub">Tin tức</a>
+        <a href="../trang-chu/index.html#dang-ky">Liên hệ</a>
+      </nav>
+      <!-- <button class="search-btn" aria-label="Tìm kiếm">&#128269;</button>
+      <button class="menu-toggle" aria-label="Menu">&#9776;</button> -->
+    </div>
+  </header>
+
+  <!-- Banner: nội dung đổi theo danh mục (chỉ hiện ở màn danh sách) -->
+  <section class="page-banner" id="banner">
+    <div class="container">
+      <div>
+        <h1 id="banner-title"></h1>
+        <p id="banner-tagline"></p>
+        <div class="line"></div>
+      </div>
+    </div>
+    <img id="banner-img" src="" alt="">
+  </section>
+
+  <main class="container">
+    <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb"></nav>
+
+    <!-- ========== MÀN 1: DANH SÁCH THEO DANH MỤC ========== -->
+    <div class="catalog view" id="view-list">
+      <aside class="sidebar">
+        <h3>&#9638; Danh mục sản phẩm</h3>
+        <div id="sidebar-links"></div>
+      </aside>
+
+      <section>
+        <div class="catalog-head">
+          <h2 id="cat-title"></h2>
+          <label class="sort">Sắp xếp theo:
+            <select id="sort">
+              <option value="new">Mới nhất</option>
+              <option value="az">Tên A–Z</option>
+            </select>
+          </label>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+    </div>
+
+    <!-- ========== MÀN 2: CHI TIẾT SẢN PHẨM (được fill theo sản phẩm đã chọn) ========== -->
+    <div class="view" id="view-detail" hidden>
+      <div class="detail">
+        <div class="gallery">
+          <div class="main-img"><img id="d-main-img" src="" alt=""></div>
+          <div class="thumbs">
+            <button class="arrow" id="thumb-prev" aria-label="Trước">&lsaquo;</button>
+            <div class="thumb-list" id="d-thumbs"></div>
+            <button class="arrow" id="thumb-next" aria-label="Sau">&rsaquo;</button>
+          </div>
+        </div>
+
+        <div class="detail-info">
+          <span class="badge" id="d-badge"></span>
+          <h1 id="d-title"></h1>
+          <p class="sub" id="d-sub"></p>
+          <p class="desc" id="d-desc"></p>
+
+          <div class="specs">
+            <h3>Thông số kỹ thuật nổi bật</h3>
+            <table><tbody id="d-specs"></tbody></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tab-intro">Giới thiệu sản phẩm</button>
+        <button class="tab-btn" data-tab="tab-detail">Chi tiết sản phẩm</button>
+      </div>
+      <div id="tab-intro" class="tab-panel active"></div>
+      <div id="tab-detail" class="tab-panel"></div>
+
+      <div class="register-box" id="dang-ky-sp">
+        <div class="left">
+          <h2>Nhận Thông Tin Tư Vấn &amp; Báo Giá</h2>
+          <p>Hãy để lại thông tin, chúng tôi sẽ liên hệ và tư vấn chi tiết nhất cho bạn.</p>
+        </div>
+        <form class="form" novalidate>
+          <div class="field">
+            <label for="name">Họ và tên <span class="req">*</span></label>
+            <input id="name" type="text" placeholder="Nhập họ và tên" required>
+            <div class="err-msg">Vui lòng nhập họ và tên</div>
+          </div>
+          <div class="field">
+            <label for="phone">Số điện thoại <span class="req">*</span></label>
+            <input id="phone" type="tel" placeholder="Nhập số điện thoại" required>
+            <div class="err-msg">Số điện thoại không hợp lệ</div>
+          </div>
+          <div class="field">
+            <label for="product">Sản phẩm quan tâm <span class="req">*</span></label>
+            <select id="product" required></select>
+            <div class="err-msg">Vui lòng chọn sản phẩm</div>
+          </div>
+          <div class="field">
+            <label for="province">Tỉnh / Thành phố <span class="req">*</span></label>
+            <select id="province" required>
+              <option value="">Chọn Tỉnh / Thành phố</option>
+              <option>Hà Nội</option><option>TP. Hồ Chí Minh</option><option>Hải Phòng</option><option>Đà Nẵng</option>
+            </select>
+            <div class="err-msg">Vui lòng chọn tỉnh / thành phố</div>
+          </div>
+          <button type="submit" class="btn-submit">Nhận tư vấn &amp; báo giá</button>
+          <p class="form-note">Chúng tôi cam kết bảo mật thông tin cá nhân của khách hàng</p>
+          <div class="form-success">Cảm ơn bạn! Chúng tôi sẽ liên hệ trong thời gian sớm nhất.</div>
+        </form>
+      </div>
+
+      <h2 class="bar-title">Sản phẩm tương tự</h2>
+      <div class="related" id="d-related"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <a href="../trang-chu/index.html" class="logo"><img src="../assets/images/logo.jpg" alt="" width="150" height="50"></a>
+        <p class="company">(Vững bước cùng doanh nghiệp Việt)</p>
+        <ul class="info">
+          <li>&#128205; Trụ sở: Tầng 5, Tháp Tây HanCorp Plaza, 72 Trần Đăng Ninh, P. Nghĩa Đô, Hà Nội</li>
+          <li>&#128222; Hotline: 02435337281 | 0905 199 992</li>
+          <li>&#9993; marketing@otohaiau.vn</li>
+          <li>&#127760; Website: otohaiau.vn</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Danh mục sản phẩm</h4>
+        <a href="../san-pham/index.html#/dau-keo">Đầu kéo</a><a href="../san-pham/index.html#/ben-tron">Ben trộn</a><a href="../san-pham/index.html#/tai-thung">Tải thùng</a><a href="../san-pham/index.html#/mooc">Mooc</a>
+      </div>
+      <div class="col">
+        <h4>Kết nối với chúng tôi</h4>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" class="yt" aria-label="YouTube">&#9654;</a>
+          <a href="#" class="tt" aria-label="TikTok">&#9834;</a>
+        </div>
+      </div>
+      <div></div>
+    </div>
+    <img class="footer-art" src="banner.png" alt="">
+  </footer>
+  <div class="copyright">© 2026 Công ty Cổ phần Đầu tư ô tô Hải Âu. All rights reserved.</div>
+  <a href="tel:02435537281" class="hotline-float">&#128222; Hotline: 02435372815</a>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
